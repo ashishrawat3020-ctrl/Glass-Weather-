@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Glass Weather</string>
+    <string name="widget_tab_hourly">6 Hours</string>
+    <string name="widget_tab_daily">6 Days</string>
+    <string name="widget_refresh_desc">Refresh weather</string>
+    <string name="widget_weather_icon_desc">Weather condition icon</string>
+    <string name="widget_tap_to_update">Tap to update</string>
+    <string name="widget_loading">Loading…</string>
+    <string name="widget_description">Live weather, AQI, and 6-hour or 6-day liquid glass forecast</string>
+</resources>

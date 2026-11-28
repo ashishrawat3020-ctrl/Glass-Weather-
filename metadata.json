@@ -1,0 +1,6 @@
+{
+  "name": "Glass Weather",
+  "description": "A visually polished weather application featuring real-time meteorological forecasts, intelligent atmospheric suggestions, and a dynamic liquid glass canvas animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

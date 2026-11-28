@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Storm cloud -->
+    <path android:pathData="M19.1,8.5C18.4,5.2 15.5,2.8 12,2.8 9.2,2.8 6.8,4.3 5.6,6.6 2.8,6.9 0.6,9.3 0.6,12.2c0,3.1 2.5,5.6 5.6,5.6h12.4c2.6,0 4.8,-2.1 4.8,-4.7 0,-2.5 -1.9,-4.4 -4.3,-4.6z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="12"
+                android:endY="17.8"
+                android:startX="12"
+                android:startY="2.8"
+                android:type="linear">
+                <item android:color="#FFAAB8C5" android:offset="0.0" />
+                <item android:color="#FF6F8091" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp lightning bolt -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M13.6,13.2h-2.4l-1.4,4.8h2.2l-1,4.8l4.8,-6.2h-2.5z" />
+</vector>
