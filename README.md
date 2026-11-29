@@ -33,9 +33,15 @@ Featuring a Liquid Glass-inspired design, smooth UI elements and practical weath
 - OkHttp
 - Gemini API
 
-📱 Screenshots
+## 📱 Screenshots
 
-<!-- Add screenshots of your app here -->🏗️ Project
+<p align="center">
+  <img src="w2.png" width="250"/>
+  <img src="w3.png" width="250"/>
+  <img src="w4.png" width="250"/>
+  <img src="w5.png" width="250"/>
+  <img src="w1.jpg" width="250"/>
+</p>
 
 This project is built using modern Android development technologies and tools.
 
