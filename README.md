@@ -1,22 +1,31 @@
-🌤️ Glass Weather
+🌦️ Glass Weather
 
-A modern Android weather application featuring a beautiful liquid glass interface, real-time weather forecasts, and intelligent atmospheric suggestions.
+<p align="center">
+  <b>A modern Android weather app with a beautiful Liquid Glass interface.</b>
+</p><p align="center">
+  Built with Kotlin & Jetpack Compose
+</p>---
 
-✨ Features
+✨ About
 
-- 🌦️ Real-time weather information
-- 🌡️ Weather forecasts
+Glass Weather is a modern Android weather application designed to combine useful weather information with a clean, immersive and visually appealing interface.
+
+Featuring a Liquid Glass-inspired design, smooth UI elements and practical weather tools, Glass Weather makes checking the weather a more enjoyable experience.
+
+🚀 Features
+
+- 🌤️ Real-time weather information
 - 📍 Location-based weather
-- 🌙 Dynamic sun and moon visuals
-- 💧 Liquid glass animated interface
-- 🏙️ Save and manage multiple cities
-- 📱 Custom Android home-screen weather widgets
+- 🌡️ Weather forecasts
+- 🌙 Sun & moon information
+- 🌆 Multiple saved cities
+- 🧊 Liquid Glass UI
 - 🤖 Gemini AI integration
+- 📱 Android home-screen widgets
 
-🛠️ Tech Stack
+🛠️ Built With
 
 - Kotlin
-- Android SDK
 - Jetpack Compose
 - Material 3
 - Room Database
@@ -24,28 +33,20 @@ A modern Android weather application featuring a beautiful liquid glass interfac
 - OkHttp
 - Gemini API
 
-📱 Project Details
+📱 Screenshots
 
-- Minimum Android version: Android 7.0 (API 24)
-- Target SDK: 36
-- Version: 1.1
+<!-- Add screenshots of your app here -->🏗️ Project
 
-🚀 Getting Started
-
-1. Clone this repository.
-2. Open the project in Android Studio.
-3. Configure the required API keys using the provided ".env.example" as a reference.
-4. Sync Gradle.
-5. Build and run the application.
-
-🔐 API Configuration
-
-This project uses API keys for certain services.
-
-Never upload real API keys, passwords, or secrets to GitHub.
+This project is built using modern Android development technologies and tools.
 
 👨‍💻 Developer
 
 Ashish Rawat
 
-Learning, building and exploring technology.
+- GitHub: "@ashishrawat3020-ctrl" (https://github.com/ashishrawat3020-ctrl)
+
+---
+
+<p align="center">
+  Made with ❤️ and Kotlin
+</p>
